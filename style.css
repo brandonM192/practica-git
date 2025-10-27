@@ -1,0 +1,93 @@
+ body {
+      background-image: url('1.jpeg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      font-family: 'Segoe UI', sans-serif;
+      
+    }
+
+    header {
+      background-color: rgba(61, 57, 55, 0.9);
+      border-bottom: 3px solid #aaa2a2;
+    }
+
+    header .navbar-brand {
+      color: white !important;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+    }
+
+    header .navbar-brand::before {
+      content: '';
+      display: inline-block;
+      width: 25px;
+      height: 25px;
+      margin-right: 8px;
+      background: radial-gradient(circle at center, #3be989, #004040);
+      border-radius: 50%;
+    }
+
+    .search-bar input {
+      border-radius: 10px;
+    }
+
+    .sidebar {
+      background-color: rgba(61, 57, 55, 0.9);
+      color: white;
+      min-height: 100vh;
+      width: 220px;
+      position: fixed;
+      top: 56px;
+      left: 0;
+      padding-top: 20px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      transition: background 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .sidebar i {
+      margin-right: 10px;
+      color: #3be989;
+    }
+
+    main {
+      margin-left: 240px;
+      background-color: rgba(7, 235, 45, 0.15);
+      min-height: 100vh;
+      padding: 40px;
+    }
+
+    .productos .card {
+      border-radius: 15px;
+      transition: transform 0.2s;
+    }
+
+    .productos .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .productos .card img {
+      height: 160px;
+      object-fit: contain;
+    }
+
+    footer {
+      background-color: rgba(42, 42, 42, 0.9);
+      color: white;
+      text-align: center;
+      padding: 12px 0;
+      font-size: 14px;
+      margin-left: 240px;
+    }
